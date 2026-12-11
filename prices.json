@@ -1,11 +1,11 @@
 {
-  "last_updated_ist": "2026-12-09T17:19:19.637885+05:30",
+  "last_updated_ist": "2026-12-11T21:02:17.458542+05:30",
   "source": "businesstoday.in",
   "petrol": [
     {
       "city": "Adilabad",
       "state": "Telangana",
-      "price": 117.08
+      "price": 117.07
     },
     {
       "city": "Agar",
@@ -115,7 +115,7 @@
     {
       "city": "Amroha",
       "state": "Uttar Pradesh",
-      "price": 102.26
+      "price": 102.36
     },
     {
       "city": "Anand",
@@ -265,7 +265,7 @@
     {
       "city": "Bangalore",
       "state": "Karnataka",
-      "price": 110.82
+      "price": 111.68
     },
     {
       "city": "Bangalore Rural",
@@ -285,7 +285,7 @@
     {
       "city": "Banswara",
       "state": "Rajasthan",
-      "price": 114.15
+      "price": 112.68
     },
     {
       "city": "Barabanki",
@@ -300,7 +300,7 @@
     {
       "city": "Baran",
       "state": "Rajasthan",
-      "price": 112.68
+      "price": 114.0
     },
     {
       "city": "Bareilly",
@@ -315,7 +315,7 @@
     {
       "city": "Barmer",
       "state": "Rajasthan",
-      "price": 114.0
+      "price": 112.85
     },
     {
       "city": "Barnala",
@@ -395,7 +395,7 @@
     {
       "city": "Bharatpur",
       "state": "Rajasthan",
-      "price": 112.28
+      "price": 113.66
     },
     {
       "city": "Bharuch",
@@ -410,7 +410,7 @@
     {
       "city": "Bhilwara",
       "state": "Rajasthan",
-      "price": 113.66
+      "price": 114.15
     },
     {
       "city": "Bhind",
@@ -455,7 +455,7 @@
     {
       "city": "Bikaner",
       "state": "Rajasthan",
-      "price": 114.15
+      "price": 112.44
     },
     {
       "city": "Bilaspur",
@@ -520,7 +520,7 @@
     {
       "city": "Bundi",
       "state": "Rajasthan",
-      "price": 112.44
+      "price": 112.3
     },
     {
       "city": "Burhanpur",
@@ -545,7 +545,7 @@
     {
       "city": "Chamba",
       "state": "Himachal Pradesh",
-      "price": 103.19
+      "price": 102.2
     },
     {
       "city": "Chamoli",
@@ -660,7 +660,7 @@
     {
       "city": "Chittorgarh",
       "state": "Rajasthan",
-      "price": 112.3
+      "price": 114.15
     },
     {
       "city": "Churachandpur",
@@ -670,7 +670,7 @@
     {
       "city": "Churu",
       "state": "Rajasthan",
-      "price": 114.15
+      "price": 113.71
     },
     {
       "city": "Coimbatore",
@@ -750,7 +750,7 @@
     {
       "city": "Dausa",
       "state": "Rajasthan",
-      "price": 113.71
+      "price": 113.41
     },
     {
       "city": "Davangere",
@@ -820,7 +820,7 @@
     {
       "city": "Dhaulpur",
       "state": "Rajasthan",
-      "price": 113.41
+      "price": 114.15
     },
     {
       "city": "Dhemaji",
@@ -855,7 +855,7 @@
     {
       "city": "Dimapur",
       "state": "Nagaland",
-      "price": 103.67
+      "price": 106.01
     },
     {
       "city": "Dindigul",
@@ -885,7 +885,7 @@
     {
       "city": "Dungarpur",
       "state": "Rajasthan",
-      "price": 114.15
+      "price": 114.16
     },
     {
       "city": "Durg",
@@ -910,7 +910,7 @@
     {
       "city": "East Garo Hills",
       "state": "Meghalaya",
-      "price": 102.09
+      "price": 102.07
     },
     {
       "city": "East Godavari",
@@ -1045,12 +1045,12 @@
     {
       "city": "Ganganagar",
       "state": "Rajasthan",
-      "price": 114.15
+      "price": 113.39
     },
     {
       "city": "Gangtok",
       "state": "Sikkim",
-      "price": 110.8
+      "price": 102.12
     },
     {
       "city": "Ganjam",
@@ -1090,7 +1090,7 @@
     {
       "city": "Gir Somnath",
       "state": "Gujarat",
-      "price": 102.66
+      "price": 102.31
     },
     {
       "city": "Giridih",
@@ -1165,7 +1165,7 @@
     {
       "city": "Gurdaspur",
       "state": "Punjab",
-      "price": 105.3
+      "price": 105.42
     },
     {
       "city": "Gurgaon",
@@ -1190,7 +1190,7 @@
     {
       "city": "Hamirpur",
       "state": "Himachal Pradesh",
-      "price": 103.19
+      "price": 101.45
     },
     {
       "city": "Hanumangarh",
@@ -1320,12 +1320,12 @@
     {
       "city": "Jaipur",
       "state": "Rajasthan",
-      "price": 113.19
+      "price": 112.49
     },
     {
       "city": "Jaisalmer",
       "state": "Rajasthan",
-      "price": 114.16
+      "price": 112.21
     },
     {
       "city": "Jajpur",
@@ -1355,7 +1355,7 @@
     {
       "city": "Jalor",
       "state": "Rajasthan",
-      "price": 113.39
+      "price": 114.17
     },
     {
       "city": "Jalpaiguri",
@@ -1370,7 +1370,7 @@
     {
       "city": "Jamnagar",
       "state": "Gujarat",
-      "price": 102.31
+      "price": 102.66
     },
     {
       "city": "Jamtara",
@@ -1425,7 +1425,7 @@
     {
       "city": "Jhalawar",
       "state": "Rajasthan",
-      "price": 113.04
+      "price": 113.69
     },
     {
       "city": "Jhansi",
@@ -1445,7 +1445,7 @@
     {
       "city": "Jhunjhunu",
       "state": "Rajasthan",
-      "price": 114.15
+      "price": 113.2
     },
     {
       "city": "Jind",
@@ -1460,7 +1460,7 @@
     {
       "city": "Jodhpur",
       "state": "Rajasthan",
-      "price": 112.49
+      "price": 113.18
     },
     {
       "city": "Jogulamba Gadwal",
@@ -1475,7 +1475,7 @@
     {
       "city": "Junagadh",
       "state": "Gujarat",
-      "price": 102.66
+      "price": 101.79
     },
     {
       "city": "Kaimur",
@@ -1535,7 +1535,7 @@
     {
       "city": "Kangra",
       "state": "Himachal Pradesh",
-      "price": 103.15
+      "price": 101.93
     },
     {
       "city": "Kanker",
@@ -1580,7 +1580,7 @@
     {
       "city": "Karauli",
       "state": "Rajasthan",
-      "price": 113.13
+      "price": 113.15
     },
     {
       "city": "Karbi Anglong",
@@ -1680,7 +1680,7 @@
     {
       "city": "Kheda",
       "state": "Gujarat",
-      "price": 101.79
+      "price": 101.74
     },
     {
       "city": "Khordha",
@@ -1700,12 +1700,12 @@
     {
       "city": "Kinnaur",
       "state": "Himachal Pradesh",
-      "price": 102.81
+      "price": 103.19
     },
     {
       "city": "Kiphere",
       "state": "Nagaland",
-      "price": 106.01
+      "price": 104.9
     },
     {
       "city": "Kishanganj",
@@ -1730,7 +1730,7 @@
     {
       "city": "Kohima",
       "state": "Nagaland",
-      "price": 104.9
+      "price": 105.53
     },
     {
       "city": "Kokrajhar",
@@ -1795,7 +1795,7 @@
     {
       "city": "Kota",
       "state": "Rajasthan",
-      "price": 112.21
+      "price": 113.56
     },
     {
       "city": "Kottayam",
@@ -1825,7 +1825,7 @@
     {
       "city": "Kullu",
       "state": "Himachal Pradesh",
-      "price": 102.26
+      "price": 103.2
     },
     {
       "city": "Kupwara",
@@ -1850,12 +1850,12 @@
     {
       "city": "Kutch",
       "state": "Gujarat",
-      "price": 101.74
+      "price": 102.1
     },
     {
       "city": "Lahul And Spiti",
       "state": "Himachal Pradesh",
-      "price": 100.91
+      "price": 103.19
     },
     {
       "city": "Lakhimpur Kheri",
@@ -1910,7 +1910,7 @@
     {
       "city": "Longleng",
       "state": "Nagaland",
-      "price": 105.53
+      "price": 105.92
     },
     {
       "city": "Lower Dibang Valley",
@@ -1960,7 +1960,7 @@
     {
       "city": "Mahabubnagar",
       "state": "Telangana",
-      "price": 117.12
+      "price": 116.64
     },
     {
       "city": "Maharajganj",
@@ -1985,7 +1985,7 @@
     {
       "city": "Mahisagar",
       "state": "Gujarat",
-      "price": 102.96
+      "price": 102.16
     },
     {
       "city": "Mahoba",
@@ -2085,7 +2085,7 @@
     {
       "city": "Mehsana",
       "state": "Gujarat",
-      "price": 102.1
+      "price": 101.87
     },
     {
       "city": "Mewat",
@@ -2105,12 +2105,12 @@
     {
       "city": "Mokokchung",
       "state": "Nagaland",
-      "price": 105.92
+      "price": 105.8
     },
     {
       "city": "Mon",
       "state": "Nagaland",
-      "price": 105.8
+      "price": 104.12
     },
     {
       "city": "Moradabad",
@@ -2120,7 +2120,7 @@
     {
       "city": "Morbi",
       "state": "Gujarat",
-      "price": 102.16
+      "price": 102.41
     },
     {
       "city": "Morena",
@@ -2185,7 +2185,7 @@
     {
       "city": "Nadiad",
       "state": "Gujarat",
-      "price": 102.16
+      "price": 102.41
     },
     {
       "city": "Nagaon",
@@ -2201,11 +2201,6 @@
       "city": "Nagarkurnool",
       "state": "Telangana",
       "price": 117.03
-    },
-    {
-      "city": "Nagaur",
-      "state": "Rajasthan",
-      "price": 114.17
     },
     {
       "city": "Nagpur",
@@ -2250,7 +2245,7 @@
     {
       "city": "Narmada",
       "state": "Gujarat",
-      "price": 101.87
+      "price": 101.97
     },
     {
       "city": "Narsimhapur",
@@ -2265,7 +2260,7 @@
     {
       "city": "Navsari",
       "state": "Gujarat",
-      "price": 102.41
+      "price": 101.6
     },
     {
       "city": "Nawada",
@@ -2280,7 +2275,7 @@
     {
       "city": "Neemuch",
       "state": "Madhya Pradesh",
-      "price": 114.75
+      "price": 114.64
     },
     {
       "city": "Nellore",
@@ -2328,11 +2323,6 @@
       "price": 88.66
     },
     {
-      "city": "North District",
-      "state": "Sikkim",
-      "price": 102.12
-    },
-    {
       "city": "North Garo Hills",
       "state": "Meghalaya",
       "price": 100.69
@@ -2378,11 +2368,6 @@
       "price": 111.9
     },
     {
-      "city": "Pali",
-      "state": "Rajasthan",
-      "price": 113.69
-    },
-    {
       "city": "Palwal",
       "state": "Haryana",
       "price": 103.02
@@ -2390,12 +2375,12 @@
     {
       "city": "Panch Mahal",
       "state": "Gujarat",
-      "price": 101.97
+      "price": 102.44
     },
     {
       "city": "Panchkula",
       "state": "Haryana",
-      "price": 103.14
+      "price": 103.79
     },
     {
       "city": "Panipat",
@@ -2435,7 +2420,7 @@
     {
       "city": "Patan",
       "state": "Gujarat",
-      "price": 101.6
+      "price": 101.59
     },
     {
       "city": "Pathanamthitta",
@@ -2475,12 +2460,12 @@
     {
       "city": "Peren",
       "state": "Nagaland",
-      "price": 104.12
+      "price": 105.65
     },
     {
       "city": "Phek",
       "state": "Nagaland",
-      "price": 104.96
+      "price": 105.87
     },
     {
       "city": "Pilibhit",
@@ -2500,7 +2485,7 @@
     {
       "city": "Porbandar",
       "state": "Gujarat",
-      "price": 102.44
+      "price": 102.51
     },
     {
       "city": "Port Blair",
@@ -2595,7 +2580,7 @@
     {
       "city": "Rajkot",
       "state": "Gujarat",
-      "price": 101.59
+      "price": 101.82
     },
     {
       "city": "Rajnandgaon",
@@ -2606,11 +2591,6 @@
       "city": "Rajouri",
       "state": "Jammu And Kashmir",
       "price": 105.38
-    },
-    {
-      "city": "Rajsamand",
-      "state": "Rajasthan",
-      "price": 113.18
     },
     {
       "city": "Ramanagara",
@@ -2630,7 +2610,7 @@
     {
       "city": "Rampur",
       "state": "Uttar Pradesh",
-      "price": 102.23
+      "price": 102.51
     },
     {
       "city": "Ranchi",
@@ -2695,7 +2675,7 @@
     {
       "city": "Sabar Kantha",
       "state": "Gujarat",
-      "price": 102.51
+      "price": 102.53
     },
     {
       "city": "Sagar",
@@ -2770,7 +2750,7 @@
     {
       "city": "Sas Nagar",
       "state": "Punjab",
-      "price": 105.61
+      "price": 105.56
     },
     {
       "city": "Satara",
@@ -2781,11 +2761,6 @@
       "city": "Satna",
       "state": "Madhya Pradesh",
       "price": 116.02
-    },
-    {
-      "city": "Sawai Madhopur",
-      "state": "Rajasthan",
-      "price": 114.25
     },
     {
       "city": "Sehore",
@@ -2813,11 +2788,6 @@
       "price": 116.03
     },
     {
-      "city": "Shahid Bhagat Singh Nagar",
-      "state": "Punjab",
-      "price": 104.82
-    },
-    {
       "city": "Shahjahanpur",
       "state": "Uttar Pradesh",
       "price": 101.73
@@ -2840,7 +2810,7 @@
     {
       "city": "Sheohar",
       "state": "Bihar",
-      "price": 114.56
+      "price": 114.36
     },
     {
       "city": "Sheopur",
@@ -2885,17 +2855,12 @@
     {
       "city": "Sidharthnagar",
       "state": "Uttar Pradesh",
-      "price": 103.06
+      "price": 102.71
     },
     {
       "city": "Sidhi",
       "state": "Madhya Pradesh",
       "price": 114.99
-    },
-    {
-      "city": "Sikar",
-      "state": "Rajasthan",
-      "price": 113.57
     },
     {
       "city": "Silvassa",
@@ -2923,11 +2888,6 @@
       "price": 102.26
     },
     {
-      "city": "Sirohi",
-      "state": "Rajasthan",
-      "price": 114.14
-    },
-    {
       "city": "Sirsa",
       "state": "Haryana",
       "price": 103.91
@@ -2935,7 +2895,7 @@
     {
       "city": "Sitamarhi",
       "state": "Bihar",
-      "price": 114.67
+      "price": 114.56
     },
     {
       "city": "Sitapur",
@@ -2993,14 +2953,9 @@
       "price": 88.66
     },
     {
-      "city": "South District",
-      "state": "Sikkim",
-      "price": 110.8
-    },
-    {
       "city": "South Garo Hills",
       "state": "Meghalaya",
-      "price": 102.13
+      "price": 102.05
     },
     {
       "city": "South Goa",
@@ -3030,7 +2985,7 @@
     {
       "city": "Supaul",
       "state": "Bihar",
-      "price": 114.52
+      "price": 114.67
     },
     {
       "city": "Surajpur",
@@ -3040,12 +2995,12 @@
     {
       "city": "Surat",
       "state": "Gujarat",
-      "price": 101.82
+      "price": 102.33
     },
     {
       "city": "Surendranagar",
       "state": "Gujarat",
-      "price": 102.53
+      "price": 102.92
     },
     {
       "city": "Surguja",
@@ -3060,12 +3015,7 @@
     {
       "city": "Tapi",
       "state": "Gujarat",
-      "price": 102.33
-    },
-    {
-      "city": "Tarn Taran Sahib",
-      "state": "Punjab",
-      "price": 105.56
+      "price": 101.46
     },
     {
       "city": "Tawang",
@@ -3090,7 +3040,7 @@
     {
       "city": "The Dangs",
       "state": "Gujarat",
-      "price": 102.92
+      "price": 102.46
     },
     {
       "city": "Theni",
@@ -3105,7 +3055,7 @@
     {
       "city": "Thiruvarur",
       "state": "Tamil Nadu",
-      "price": 108.28
+      "price": 108.3
     },
     {
       "city": "Thrissur",
@@ -3143,11 +3093,6 @@
       "price": 108.96
     },
     {
-      "city": "Tonk",
-      "state": "Rajasthan",
-      "price": 113.56
-    },
-    {
       "city": "Trichy",
       "state": "Tamil Nadu",
       "price": 107.78
@@ -3158,11 +3103,6 @@
       "price": 115.49
     },
     {
-      "city": "Tuensang",
-      "state": "Nagaland",
-      "price": 105.9
-    },
-    {
       "city": "Tumkur",
       "state": "Karnataka",
       "price": 112.05
@@ -3171,11 +3111,6 @@
       "city": "Tuticorin",
       "state": "Tamil Nadu",
       "price": 108.73
-    },
-    {
-      "city": "Udaipur",
-      "state": "Rajasthan",
-      "price": 113.37
     },
     {
       "city": "Udalguri",
@@ -3223,11 +3158,6 @@
       "price": 114.22
     },
     {
-      "city": "Uttar Kannad",
-      "state": "Karnataka",
-      "price": 112.05
-    },
-    {
       "city": "Uttarkashi",
       "state": "Uttarakhand",
       "price": 101.79
@@ -3240,7 +3170,7 @@
     {
       "city": "Vaishali",
       "state": "Bihar",
-      "price": 114.67
+      "price": 114.52
     },
     {
       "city": "Valsad",
@@ -3303,11 +3233,6 @@
       "price": 113.17
     },
     {
-      "city": "Washim",
-      "state": "Maharashtra",
-      "price": 112.63
-    },
-    {
       "city": "Wayanad",
       "state": "Kerala",
       "price": 115.01
@@ -3315,12 +3240,7 @@
     {
       "city": "West Champaran",
       "state": "Bihar",
-      "price": 114.95
-    },
-    {
-      "city": "West District",
-      "state": "Sikkim",
-      "price": 110.8
+      "price": 114.67
     },
     {
       "city": "West Godavari",
@@ -3348,34 +3268,14 @@
       "price": 105.0
     },
     {
-      "city": "Wokha",
-      "state": "Nagaland",
-      "price": 105.65
-    },
-    {
       "city": "Yadadri Bhuvanagiri",
       "state": "Telangana",
       "price": 115.51
     },
     {
-      "city": "Yadgir",
-      "state": "Karnataka",
-      "price": 111.28
-    },
-    {
       "city": "Yamuna Nagar",
       "state": "Haryana",
       "price": 102.99
-    },
-    {
-      "city": "Yavatmal",
-      "state": "Maharashtra",
-      "price": 113.17
-    },
-    {
-      "city": "Zunheboto",
-      "state": "Nagaland",
-      "price": 105.87
     },
     {
       "city": "Andhra Pradesh",
@@ -3395,7 +3295,7 @@
     {
       "city": "Bihar",
       "state": "Bihar",
-      "price": 114.36
+      "price": 114.34
     },
     {
       "city": "Chhattisgarh",
@@ -3425,17 +3325,17 @@
     {
       "city": "Gujarat",
       "state": "Gujarat",
-      "price": 102.3
+      "price": 102.27
     },
     {
       "city": "Haryana",
       "state": "Haryana",
-      "price": 103.06
+      "price": 103.09
     },
     {
       "city": "Himachal Pradesh",
       "state": "Himachal Pradesh",
-      "price": 102.51
+      "price": 102.4
     },
     {
       "city": "Jammu And Kashmir",
@@ -3450,7 +3350,7 @@
     {
       "city": "Karnataka",
       "state": "Karnataka",
-      "price": 111.32
+      "price": 111.35
     },
     {
       "city": "Kerala",
@@ -3475,7 +3375,7 @@
     {
       "city": "Meghalaya",
       "state": "Meghalaya",
-      "price": 101.54
+      "price": 101.53
     },
     {
       "city": "Mizoram",
@@ -3485,7 +3385,7 @@
     {
       "city": "Nagaland",
       "state": "Nagaland",
-      "price": 105.3
+      "price": 105.48
     },
     {
       "city": "Odisha",
@@ -3505,27 +3405,27 @@
     {
       "city": "Punjab",
       "state": "Punjab",
-      "price": 105.27
+      "price": 105.28
     },
     {
       "city": "Rajasthan",
       "state": "Rajasthan",
-      "price": 113.45
+      "price": 113.34
     },
     {
       "city": "Sikkim",
       "state": "Sikkim",
-      "price": 109.06
+      "price": 106.46
     },
     {
       "city": "Tamil Nadu",
       "state": "Tamil Nadu",
-      "price": 108.77
+      "price": 108.78
     },
     {
       "city": "Telangana",
       "state": "Telangana",
-      "price": 116.31
+      "price": 116.29
     },
     {
       "city": "Tripura",
@@ -3767,7 +3667,7 @@
     {
       "city": "Bageshwar",
       "state": "Uttarakhand",
-      "price": 96.62
+      "price": 96.17
     },
     {
       "city": "Bagpat",
@@ -3812,7 +3712,7 @@
     {
       "city": "Balrampur",
       "state": "Uttar Pradesh",
-      "price": 96.27
+      "price": 96.37
     },
     {
       "city": "Banas Kantha",
@@ -3832,7 +3732,7 @@
     {
       "city": "Bangalore",
       "state": "Karnataka",
-      "price": 98.77
+      "price": 99.56
     },
     {
       "city": "Bangalore Rural",
@@ -4112,7 +4012,7 @@
     {
       "city": "Chamba",
       "state": "Himachal Pradesh",
-      "price": 93.04
+      "price": 94.24
     },
     {
       "city": "Chamoli",
@@ -4162,7 +4062,7 @@
     {
       "city": "Charaideo",
       "state": "Assam",
-      "price": 99.16
+      "price": 98.36
     },
     {
       "city": "Charki Dadri",
@@ -4202,7 +4102,7 @@
     {
       "city": "Chikkaballapura",
       "state": "Karnataka",
-      "price": 98.77
+      "price": 99.56
     },
     {
       "city": "Chirang",
@@ -4477,7 +4377,7 @@
     {
       "city": "East Garo Hills",
       "state": "Meghalaya",
-      "price": 93.82
+      "price": 93.8
     },
     {
       "city": "East Godavari",
@@ -4732,7 +4632,7 @@
     {
       "city": "Gurdaspur",
       "state": "Punjab",
-      "price": 95.23
+      "price": 95.34
     },
     {
       "city": "Gurgaon",
@@ -4757,7 +4657,7 @@
     {
       "city": "Hamirpur",
       "state": "Himachal Pradesh",
-      "price": 93.04
+      "price": 93.5
     },
     {
       "city": "Hanumangarh",
@@ -4927,7 +4827,7 @@
     {
       "city": "Jalpaiguri",
       "state": "West Bengal",
-      "price": 100.02
+      "price": 99.94
     },
     {
       "city": "Jammu",
@@ -5102,7 +5002,7 @@
     {
       "city": "Kangra",
       "state": "Himachal Pradesh",
-      "price": 93.04
+      "price": 93.98
     },
     {
       "city": "Kanker",
@@ -5392,7 +5292,7 @@
     {
       "city": "Kullu",
       "state": "Himachal Pradesh",
-      "price": 95.29
+      "price": 95.22
     },
     {
       "city": "Kupwara",
@@ -5422,7 +5322,7 @@
     {
       "city": "Lahul And Spiti",
       "state": "Himachal Pradesh",
-      "price": 95.29
+      "price": 95.22
     },
     {
       "city": "Lakhimpur Kheri",
@@ -5527,7 +5427,7 @@
     {
       "city": "Mahabubnagar",
       "state": "Telangana",
-      "price": 105.28
+      "price": 104.71
     },
     {
       "city": "Maharajganj",
@@ -5977,7 +5877,7 @@
     {
       "city": "Panchkula",
       "state": "Haryana",
-      "price": 95.78
+      "price": 96.41
     },
     {
       "city": "Panipat",
@@ -6027,7 +5927,7 @@
     {
       "city": "Pathankot",
       "state": "Punjab",
-      "price": 95.63
+      "price": 95.59
     },
     {
       "city": "Patiala",
@@ -6172,7 +6072,7 @@
     {
       "city": "Raisen",
       "state": "Madhya Pradesh",
-      "price": 99.84
+      "price": 99.74
     },
     {
       "city": "Rajanna Sircilla",
@@ -6222,7 +6122,7 @@
     {
       "city": "Rampur",
       "state": "Uttar Pradesh",
-      "price": 95.71
+      "price": 95.95
     },
     {
       "city": "Ranchi",
@@ -6372,7 +6272,7 @@
     {
       "city": "Saran",
       "state": "Bihar",
-      "price": 99.36
+      "price": 100.31
     },
     {
       "city": "Sas Nagar",
@@ -6492,7 +6392,7 @@
     {
       "city": "Sibsagar",
       "state": "Assam",
-      "price": 97.74
+      "price": 98.36
     },
     {
       "city": "Siddipet",
@@ -6587,7 +6487,7 @@
     {
       "city": "Sonitpur",
       "state": "Assam",
-      "price": 97.75
+      "price": 98.56
     },
     {
       "city": "South 24 Parganas",
@@ -6757,7 +6657,7 @@
     {
       "city": "Tinsukia",
       "state": "Assam",
-      "price": 97.53
+      "price": 99.16
     },
     {
       "city": "Tirap",
@@ -6987,7 +6887,7 @@
     {
       "city": "West Garo Hills",
       "state": "Meghalaya",
-      "price": 93.86
+      "price": 93.78
     },
     {
       "city": "West Imphal",
@@ -7042,7 +6942,7 @@
     {
       "city": "Yamuna Nagar",
       "state": "Haryana",
-      "price": 95.41
+      "price": 95.64
     },
     {
       "city": "Yanam",
@@ -7072,12 +6972,12 @@
     {
       "city": "Assam",
       "state": "Assam",
-      "price": 97.67
+      "price": 97.74
     },
     {
       "city": "Bihar",
       "state": "Bihar",
-      "price": 100.28
+      "price": 100.3
     },
     {
       "city": "Chhattisgarh",
@@ -7112,12 +7012,12 @@
     {
       "city": "Haryana",
       "state": "Haryana",
-      "price": 95.7
+      "price": 95.74
     },
     {
       "city": "Himachal Pradesh",
       "state": "Himachal Pradesh",
-      "price": 94.31
+      "price": 94.52
     },
     {
       "city": "Jammu And Kashmir",
@@ -7132,7 +7032,7 @@
     {
       "city": "Karnataka",
       "state": "Karnataka",
-      "price": 99.15
+      "price": 99.21
     },
     {
       "city": "Kerala",
@@ -7157,7 +7057,7 @@
     {
       "city": "Meghalaya",
       "state": "Meghalaya",
-      "price": 93.72
+      "price": 93.71
     },
     {
       "city": "Mizoram",
@@ -7202,7 +7102,7 @@
     {
       "city": "Telangana",
       "state": "Telangana",
-      "price": 104.41
+      "price": 104.39
     },
     {
       "city": "Tripura",
@@ -7217,7 +7117,7 @@
     {
       "city": "Uttarakhand",
       "state": "Uttarakhand",
-      "price": 96.34
+      "price": 96.31
     },
     {
       "city": "West Bengal",
