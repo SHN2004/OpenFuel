@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "2026-12-13T19:12:08.871836+05:30",
+  "last_updated_ist": "2026-12-14T20:10:45.972546+05:30",
   "source": "businesstoday.in",
   "petrol": [
     {
@@ -35,7 +35,7 @@
     {
       "city": "Aizwal",
       "state": "Mizoram",
-      "price": 106.54
+      "price": 106.96
     },
     {
       "city": "Ajmer",
@@ -80,7 +80,7 @@
     {
       "city": "Alwar",
       "state": "Rajasthan",
-      "price": 113.07
+      "price": 113.32
     },
     {
       "city": "Ambala",
@@ -165,7 +165,7 @@
     {
       "city": "Ashoknagar",
       "state": "Madhya Pradesh",
-      "price": 114.91
+      "price": 115.13
     },
     {
       "city": "Auraiya",
@@ -370,7 +370,7 @@
     {
       "city": "Betul",
       "state": "Madhya Pradesh",
-      "price": 114.42
+      "price": 115.05
     },
     {
       "city": "Bhadradri Kothagudem",
@@ -910,7 +910,7 @@
     {
       "city": "East Garo Hills",
       "state": "Meghalaya",
-      "price": 102.07
+      "price": 102.09
     },
     {
       "city": "East Godavari",
@@ -990,7 +990,7 @@
     {
       "city": "Fatehabad",
       "state": "Haryana",
-      "price": 103.69
+      "price": 103.66
     },
     {
       "city": "Fatehgarh Sahib",
@@ -1325,7 +1325,7 @@
     {
       "city": "Jaisalmer",
       "state": "Rajasthan",
-      "price": 114.16
+      "price": 114.15
     },
     {
       "city": "Jajpur",
@@ -2415,7 +2415,7 @@
     {
       "city": "Panchkula",
       "state": "Haryana",
-      "price": 103.79
+      "price": 103.14
     },
     {
       "city": "Panipat",
@@ -2840,7 +2840,7 @@
     {
       "city": "Sehore",
       "state": "Madhya Pradesh",
-      "price": 115.47
+      "price": 116.02
     },
     {
       "city": "Senapati",
@@ -3600,7 +3600,7 @@
     {
       "city": "Haryana",
       "state": "Haryana",
-      "price": 103.09
+      "price": 103.06
     },
     {
       "city": "Himachal Pradesh",
@@ -3630,7 +3630,7 @@
     {
       "city": "Madhya Pradesh",
       "state": "Madhya Pradesh",
-      "price": 115.42
+      "price": 115.44
     },
     {
       "city": "Maharashtra",
@@ -3650,7 +3650,7 @@
     {
       "city": "Mizoram",
       "state": "Mizoram",
-      "price": 106.69
+      "price": 106.74
     },
     {
       "city": "Nagaland",
@@ -3675,7 +3675,7 @@
     {
       "city": "Rajasthan",
       "state": "Rajasthan",
-      "price": 113.45
+      "price": 113.46
     },
     {
       "city": "Sikkim",
@@ -3767,7 +3767,7 @@
     {
       "city": "Aizwal",
       "state": "Mizoram",
-      "price": 95.16
+      "price": 95.79
     },
     {
       "city": "Ajmer",
@@ -3812,7 +3812,7 @@
     {
       "city": "Alwar",
       "state": "Rajasthan",
-      "price": 98.12
+      "price": 98.34
     },
     {
       "city": "Ambala",
@@ -3897,7 +3897,7 @@
     {
       "city": "Ashoknagar",
       "state": "Madhya Pradesh",
-      "price": 99.97
+      "price": 100.16
     },
     {
       "city": "Auraiya",
@@ -3937,7 +3937,7 @@
     {
       "city": "Bagpat",
       "state": "Uttar Pradesh",
-      "price": 95.67
+      "price": 96.07
     },
     {
       "city": "Bahraich",
@@ -4102,7 +4102,7 @@
     {
       "city": "Betul",
       "state": "Madhya Pradesh",
-      "price": 99.54
+      "price": 100.12
     },
     {
       "city": "Bhadradri Kothagudem",
@@ -4182,7 +4182,7 @@
     {
       "city": "Bijnor",
       "state": "Uttar Pradesh",
-      "price": 95.59
+      "price": 95.28
     },
     {
       "city": "Bikaner",
@@ -4642,7 +4642,7 @@
     {
       "city": "East Garo Hills",
       "state": "Meghalaya",
-      "price": 93.8
+      "price": 93.82
     },
     {
       "city": "East Godavari",
@@ -4717,12 +4717,12 @@
     {
       "city": "Farrukkhabad",
       "state": "Uttar Pradesh",
-      "price": 95.85
+      "price": 95.9
     },
     {
       "city": "Fatehabad",
       "state": "Haryana",
-      "price": 96.32
+      "price": 96.29
     },
     {
       "city": "Fatehgarh Sahib",
@@ -4867,7 +4867,7 @@
     {
       "city": "Gorakhpur",
       "state": "Uttar Pradesh",
-      "price": 95.76
+      "price": 95.36
     },
     {
       "city": "Greater Mumbai",
@@ -4927,7 +4927,7 @@
     {
       "city": "Hanumangarh",
       "state": "Rajasthan",
-      "price": 99.3
+      "price": 99.29
     },
     {
       "city": "Hapur",
@@ -5172,7 +5172,7 @@
     {
       "city": "Jharsuguda",
       "state": "Odisha",
-      "price": 100.72
+      "price": 100.74
     },
     {
       "city": "Jhunjhunu",
@@ -5637,7 +5637,7 @@
     {
       "city": "Longding",
       "state": "Arunachal Pradesh",
-      "price": 89.66
+      "price": 89.1
     },
     {
       "city": "Longleng",
@@ -6147,7 +6147,7 @@
     {
       "city": "Panchkula",
       "state": "Haryana",
-      "price": 96.41
+      "price": 95.78
     },
     {
       "city": "Panipat",
@@ -6572,7 +6572,7 @@
     {
       "city": "Sehore",
       "state": "Madhya Pradesh",
-      "price": 100.51
+      "price": 101.15
     },
     {
       "city": "Senapati",
@@ -6967,7 +6967,7 @@
     {
       "city": "Tirap",
       "state": "Arunachal Pradesh",
-      "price": 89.66
+      "price": 89.1
     },
     {
       "city": "Tirunelveli",
@@ -7082,7 +7082,7 @@
     {
       "city": "Upper Sibansiri",
       "state": "Arunachal Pradesh",
-      "price": 89.11
+      "price": 89.12
     },
     {
       "city": "Uttar Dinajpur",
@@ -7287,7 +7287,7 @@
     {
       "city": "Arunachal Pradesh",
       "state": "Arunachal Pradesh",
-      "price": 88.87
+      "price": 88.8
     },
     {
       "city": "Assam",
@@ -7332,7 +7332,7 @@
     {
       "city": "Haryana",
       "state": "Haryana",
-      "price": 95.74
+      "price": 95.71
     },
     {
       "city": "Himachal Pradesh",
@@ -7362,7 +7362,7 @@
     {
       "city": "Madhya Pradesh",
       "state": "Madhya Pradesh",
-      "price": 100.49
+      "price": 100.52
     },
     {
       "city": "Maharashtra",
@@ -7382,7 +7382,7 @@
     {
       "city": "Mizoram",
       "state": "Mizoram",
-      "price": 95.49
+      "price": 95.57
     },
     {
       "city": "Nagaland",
