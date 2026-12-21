@@ -1,5 +1,5 @@
 {
-  "last_updated_ist": "2026-12-20T10:57:38.430579+05:30",
+  "last_updated_ist": "2026-12-21T11:29:59.136035+05:30",
   "source": "businesstoday.in",
   "petrol": [
     {
@@ -990,7 +990,7 @@
     {
       "city": "Fatehabad",
       "state": "Haryana",
-      "price": 103.66
+      "price": 103.69
     },
     {
       "city": "Fatehgarh Sahib",
@@ -1265,7 +1265,7 @@
     {
       "city": "Hoshiarpur",
       "state": "Punjab",
-      "price": 104.83
+      "price": 104.76
     },
     {
       "city": "Howrah",
@@ -1705,7 +1705,7 @@
     {
       "city": "Kiphere",
       "state": "Nagaland",
-      "price": 105.95
+      "price": 106.01
     },
     {
       "city": "Kishanganj",
@@ -2965,7 +2965,7 @@
     {
       "city": "Silvassa",
       "state": "Dadra And Nagar Haveli",
-      "price": 99.63
+      "price": 99.62
     },
     {
       "city": "Simdega",
@@ -3575,7 +3575,7 @@
     {
       "city": "Dadra And Nagar Haveli",
       "state": "Dadra And Nagar Haveli",
-      "price": 99.63
+      "price": 99.62
     },
     {
       "city": "Daman And Diu",
@@ -3670,7 +3670,7 @@
     {
       "city": "Punjab",
       "state": "Punjab",
-      "price": 105.27
+      "price": 105.26
     },
     {
       "city": "Rajasthan",
@@ -3902,7 +3902,7 @@
     {
       "city": "Auraiya",
       "state": "Uttar Pradesh",
-      "price": 96.29
+      "price": 96.36
     },
     {
       "city": "Aurangabad",
@@ -3937,7 +3937,7 @@
     {
       "city": "Bagpat",
       "state": "Uttar Pradesh",
-      "price": 95.67
+      "price": 96.07
     },
     {
       "city": "Bahraich",
@@ -4722,7 +4722,7 @@
     {
       "city": "Fatehabad",
       "state": "Haryana",
-      "price": 96.29
+      "price": 96.32
     },
     {
       "city": "Fatehgarh Sahib",
@@ -4997,7 +4997,7 @@
     {
       "city": "Hoshiarpur",
       "state": "Punjab",
-      "price": 94.78
+      "price": 94.71
     },
     {
       "city": "Howrah",
@@ -5162,7 +5162,7 @@
     {
       "city": "Jhansi",
       "state": "Uttar Pradesh",
-      "price": 96.12
+      "price": 96.13
     },
     {
       "city": "Jhargram",
@@ -5377,7 +5377,7 @@
     {
       "city": "Kawardha",
       "state": "Chhattisgarh",
-      "price": 102.35
+      "price": 102.4
     },
     {
       "city": "Kendrapara",
@@ -5437,7 +5437,7 @@
     {
       "city": "Kiphere",
       "state": "Nagaland",
-      "price": 97.45
+      "price": 97.47
     },
     {
       "city": "Kishanganj",
@@ -5567,7 +5567,7 @@
     {
       "city": "Kurnool",
       "state": "Andhra Pradesh",
-      "price": 105.61
+      "price": 105.66
     },
     {
       "city": "Kurukshetra",
@@ -5727,7 +5727,7 @@
     {
       "city": "Mainpuri",
       "state": "Uttar Pradesh",
-      "price": 94.91
+      "price": 95.17
     },
     {
       "city": "Majuli",
@@ -5812,7 +5812,7 @@
     {
       "city": "Meerut",
       "state": "Uttar Pradesh",
-      "price": 95.91
+      "price": 96.37
     },
     {
       "city": "Mehsana",
@@ -5997,7 +5997,7 @@
     {
       "city": "Navsari",
       "state": "Gujarat",
-      "price": 98.63
+      "price": 98.55
     },
     {
       "city": "Nawada",
@@ -6967,12 +6967,12 @@
     {
       "city": "Tirap",
       "state": "Arunachal Pradesh",
-      "price": 89.62
+      "price": 89.66
     },
     {
       "city": "Tirunelveli",
       "state": "Tamil Nadu",
-      "price": 100.01
+      "price": 100.52
     },
     {
       "city": "Tiruppur",
@@ -6982,7 +6982,7 @@
     {
       "city": "Tiruvannamalai",
       "state": "Tamil Nadu",
-      "price": 100.74
+      "price": 100.52
     },
     {
       "city": "Tonk",
@@ -7107,7 +7107,7 @@
     {
       "city": "Vaishali",
       "state": "Bihar",
-      "price": 99.71
+      "price": 99.36
     },
     {
       "city": "Valsad",
@@ -7297,7 +7297,7 @@
     {
       "city": "Bihar",
       "state": "Bihar",
-      "price": 100.3
+      "price": 100.29
     },
     {
       "city": "Chhattisgarh",
@@ -7387,7 +7387,7 @@
     {
       "city": "Nagaland",
       "state": "Nagaland",
-      "price": 96.75
+      "price": 96.76
     },
     {
       "city": "Odisha",
@@ -7417,7 +7417,7 @@
     {
       "city": "Tamil Nadu",
       "state": "Tamil Nadu",
-      "price": 100.57
+      "price": 100.58
     },
     {
       "city": "Telangana",
@@ -7432,7 +7432,7 @@
     {
       "city": "Uttar Pradesh",
       "state": "Uttar Pradesh",
-      "price": 95.82
+      "price": 95.84
     },
     {
       "city": "Uttarakhand",
